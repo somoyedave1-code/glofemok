@@ -43,7 +43,7 @@ const updateHeader = () => {
 updateHeader();
 window.addEventListener("scroll", updateHeader, { passive: true });
 
-const revealTargets = document.querySelectorAll(".intro, .approach, .programs, .belief, .stories, .gallery, .contact");
+const revealTargets = document.querySelectorAll(".intro, .approach, .programs, .belief, .stories, .leadership, .gallery, .contact");
 if ("IntersectionObserver" in window) {
   document.body.classList.add("reveal-ready");
   revealTargets.forEach((target) => target.classList.add("reveal"));
