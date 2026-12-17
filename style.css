@@ -197,6 +197,19 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .leadership-content .lead { max-width: 470px; }
 .leadership-content .underlined-link { margin-top: 23px; }
 
+.founder-story { display: grid; grid-template-columns: 1.1fr .9fr; gap: 10%; align-items: center; padding-top: 108px; padding-bottom: 112px; background: var(--forest); color: white; }
+.founder-story-content .eyebrow { margin-bottom: 21px; }
+.founder-story-content h2 { margin: 0; font-family: var(--display); font-size: clamp(42px, 5vw, 64px); font-weight: 500; letter-spacing: -.075em; line-height: 1; }
+.founder-story-content h2 em { color: var(--lime); }
+.founder-story-lead, .founder-story-note { max-width: 500px; color: rgba(255,255,255,.78); font-size: 13px; line-height: 1.9; }
+.founder-story-lead { margin: 24px 0 15px; }
+.founder-story-note { margin: 0; color: rgba(255,255,255,.62); font-size: 11px; }
+.founder-story-portrait { position: relative; width: min(100%, 430px); justify-self: end; margin: 0; padding: 0 0 22px 22px; }
+.founder-story-portrait::before { position: absolute; bottom: 0; left: 0; width: 78%; height: 77%; background: var(--lime); content: ""; }
+.founder-story-portrait img { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 38%; }
+.founder-story-portrait figcaption { position: absolute; bottom: 42px; left: -14px; max-width: 85%; padding: 12px 16px; background: var(--lime); color: var(--forest-deep); font-size: 10px; font-weight: 700; line-height: 1.5; }
+.founder-story-portrait figcaption span { display: block; font-size: 9px; font-weight: 500; }
+
 .gallery { padding-top: 110px; padding-bottom: 118px; background: #f1efe7; }
 .gallery-heading { display: flex; align-items: end; justify-content: space-between; gap: 50px; margin-bottom: 42px; }
 .gallery-heading .eyebrow { margin-bottom: 20px; }
@@ -280,10 +293,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .program-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .intro { gap: 6%; }
   .approach-panel { padding-right: 9%; padding-left: 9%; }
-  .stories, .leadership { gap: 7%; }
+  .stories, .leadership, .founder-story { gap: 7%; }
   .contact { padding-right: 8%; padding-left: 8%; }
 }
-@media (max-width: 680px) {
+@media (max-width: 1150px) {
   html { scroll-padding-top: 70px; }
   .site-header { min-height: 70px; padding: 0 6%; }
   .brand-logo { width: 46px; height: 46px; }
@@ -296,6 +309,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .navigation.is-open { display: flex; flex-direction: column; }
   .navigation a { padding: 14px 0; border-bottom: 1px solid #e3e5dd; font-size: 13px; }
   .navigation .nav-cta { align-self: flex-start; margin-top: 13px; padding: 12px 16px; border: 1px solid #c8d0c8; }
+}
+@media (max-width: 680px) {
   .hero { min-height: min(710px, calc(100svh - 70px)); align-items: flex-start; }
   .hero-image { background-position: 58% center; }
   .hero-shade { background: linear-gradient(90deg, rgba(13,39,34,.88), rgba(13,39,34,.45)), linear-gradient(0deg, rgba(12,31,28,.48), transparent 60%); }
@@ -330,6 +345,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .leadership-portrait { width: min(100%, 390px); }
   .leadership-content h2 { font-size: clamp(42px, 10vw, 58px); }
   .leadership-content h3 { margin-top: 23px; }
+  .founder-story { grid-template-columns: 1fr; gap: 39px; padding-top: 82px; padding-bottom: 82px; }
+  .founder-story-content h2 { font-size: clamp(42px, 10vw, 58px); }
+  .founder-story-portrait { width: min(100%, 390px); justify-self: start; }
   .gallery { padding-top: 82px; padding-bottom: 82px; }
   .gallery-heading { display: block; margin-bottom: 29px; }
   .gallery-heading .section-description { margin-top: 18px; }
