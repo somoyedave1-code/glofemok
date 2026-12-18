@@ -155,7 +155,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .program-card .program-image { overflow: hidden; }
 .program-image { position: relative; height: clamp(185px, 22vw, 285px); overflow: hidden; background-position: center; background-size: cover; transition: background-size .35s ease; }
 .program-image::after { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(11,30,26,.17), transparent 45%); content: ""; }
-.program-image-one { background-image: url("img/WhatsApp%20Image%202026-11-27%20at%205.12.18%20AM.jpeg"); }
+.program-image-one { background-image: url("img/WhatsApp%20Image%202026-12-18%20at%202.28.11%20AM%20%281%29.jpeg"); background-position: center 42%; }
 .program-image-two { background-image: url("img/WhatsApp%20Image%202026-11-27%20at%205.13.33%20AM.jpeg"); }
 .program-image-three { background-image: url("img/WhatsApp%20Image%202026-11-27%20at%205.12.10%20AM.jpeg"); }
 .program-image-four { background-image: url("img/WhatsApp%20Image%202026-11-27%20at%205.12.11%20AM%20%281%29.jpeg"); }
